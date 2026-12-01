@@ -16,7 +16,7 @@
 * 8.  Portfolio Filter
 * 9.  Lightbox
 * 10. Contact Form
-* 11. Maps
+* 11. Theme toggle
 *
 ================================================*/
 "use strict";
@@ -38,9 +38,11 @@ if ($body.attr("data-preloader") === "true") {
 /*===============================================
   2. Scroll Anchors
 ===============================================*/
-$('a[href^=\\#]').on('click', function(event){     
-    event.preventDefault();
-    $('html,body').animate({scrollTop:$(this.hash).offset().top + -24}, 0);
+$('a[href^="#"]').on("click", function (event) {
+  var target = this.hash && $(this.hash);
+  if (!target || !target.length) return;
+  event.preventDefault();
+  $("html,body").animate({ scrollTop: target.offset().top - 24 }, 0);
 });
 
 
@@ -177,21 +179,24 @@ var swiper = new Swiper(".testimonial-swiper", {
 /*===============================================
   7. Counter
 ===============================================*/
-$(".counter").appear(function() {
-
+$(".counter").appear(function () {
   $(this).each(function () {
-    $(this).prop("Counter",0).animate({
-        Counter: $(this).text()
-    }, {
-        duration: 2400,
-        easing: "swing",
-        step: function (now) {
-            $(this).text(Math.ceil(now));
-        }
+    var $el = $(this);
+    var target = parseFloat($el.attr("data-count") || $el.text());
+    var decimals = ((String(target).split(".")[1]) || "").length;
+    $el.attr("data-count", target);
+    $el.prop("Counter", 0).animate({ Counter: target }, {
+      duration: 2400,
+      easing: "swing",
+      step: function (now) {
+        $el.text(decimals ? now.toFixed(decimals) : Math.ceil(now));
+      },
+      complete: function () {
+        $el.text(decimals ? target.toFixed(decimals) : target);
+      }
     });
   });
-  
-},{accX: 0, accY: -10});
+}, { accX: 0, accY: -10 });
 
 
 /*===============================================
@@ -264,90 +269,55 @@ $lightboxMedia.each(function() {
 
 
 /*===============================================
-  10. Contact Form
+  10. Contact Form (Web3Forms, submitted via AJAX)
 ===============================================*/
-$(document).ready(function () {
-  $("#contactform").on("submit", function (e) {
-    e.preventDefault(); // Prevent form submission
+$("#contactform").on("submit", function (e) {
+  e.preventDefault();
+  var $form = $(this);
+  var $fields = $form.find("[required]");
+  var hasError = false;
 
-    var name = $("#name").val().trim();
-    var email = $("#email").val().trim();
-    var subject = $("#subject").val().trim();
-    var message = $("#message").val().trim();
-    var hasError = false;
+  $form.find("input, textarea").removeClass("error-color");
+  $(".submit-result span").removeClass("show-result");
 
-    // Reset previous errors
-    $("#contactform input, #contactform textarea").removeClass("error-color");
-
-    if (name === "") {
-      $("#name").addClass("error-color");
+  $fields.each(function () {
+    if ($.trim($(this).val()) === "") {
+      $(this).addClass("error-color");
       hasError = true;
-    }
-    if (email === "") {
-      $("#email").addClass("error-color");
-      hasError = true;
-    }
-    if (subject === "") {
-      $("#subject").addClass("error-color");
-      hasError = true;
-    }
-    if (message === "") {
-      $("#message").addClass("error-color");
-      hasError = true;
-    }
-
-    if (!hasError) {
-      $.ajax({
-        url: "assets/php/contact-form.php",
-        type: "POST",
-        data: $(this).serialize(),
-        success: function (response) {
-          if (response.trim() === "success") {
-            $("#success").addClass("show-result").text("Thank you! Your message has been sent.");
-            $("#contactform")[0].reset();
-          } else {
-            $("#error").addClass("show-result").text("Something went wrong, please try again.");
-          }
-        },
-        error: function () {
-          $("#error").addClass("show-result").text("Something went wrong, please try again.");
-        },
-      });
     }
   });
+  if (hasError) return;
+
+  var $button = $form.find("button[type=submit]");
+  var label = $button.text();
+  $button.prop("disabled", true).text("Sending...");
+
+  fetch($form.attr("action"), {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify(Object.fromEntries(new FormData(this)))
+  })
+    .then(function (res) { return res.json(); })
+    .then(function (data) {
+      if (data.success) {
+        $("#success").addClass("show-result");
+        $form[0].reset();
+      } else {
+        $("#error").addClass("show-result");
+      }
+    })
+    .catch(function () { $("#error").addClass("show-result"); })
+    .finally(function () { $button.prop("disabled", false).text(label); });
 });
 
 
 /*===============================================
-  11. Google Maps
+  11. Theme (light / dark) toggle
 ===============================================*/
-var mapCanvas = $(".gmap");
-
-if (mapCanvas.length) {
-  var m,divId,initLatitude, initLongitude, map;
-
-  for (var i = 0; i < mapCanvas.length; i++) {
-    m = mapCanvas[i];
-
-    initLatitude = m.dataset["latitude"];
-    initLongitude = m.dataset["longitude"];
-    divId = "#"+ m["id"];
-
-    map = new GMaps({
-      el: divId,
-      lat: initLatitude,
-      lng: initLongitude,
-      zoom: 16,
-      scrollwheel: false,
-      styles: [
-          /* style your map at https://snazzymaps.com/editor and paste JSON here */
-      ]
-    });
-
-    map.addMarker({
-      lat : initLatitude,
-      lng : initLongitude
-    });
-  }
-}
-
+$(".theme-toggle").on("click", function () {
+  var dark = !document.body.classList.contains("theme-dark");
+  document.body.classList.toggle("theme-dark", dark);
+  $(".theme-toggle").attr("aria-pressed", dark);
+  try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (err) {}
+});
+$(".theme-toggle").attr("aria-pressed", document.body.classList.contains("theme-dark"));

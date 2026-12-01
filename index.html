@@ -3,60 +3,65 @@
 
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <meta name="description" content="" />
-  <meta name="keywords" content="" />
-  <title>Elvis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elvis Kipkemoi | UI/UX Product Designer</title>
+  <meta name="description" content="Elvis Kipkemoi is a UI/UX Product Designer in Nairobi, Kenya, designing web, mobile and enterprise experiences for Kenya Airways and others. Explore case..." />
+  <meta name="author" content="Elvis Kipkemoi" />
+  <meta name="color-scheme" content="light dark" />
+  <!-- Social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elvis Kipkemoi | UI/UX Product Designer" />
+  <meta property="og:description" content="Elvis Kipkemoi is a UI/UX Product Designer in Nairobi, Kenya, designing web, mobile and enterprise experiences for Kenya Airways and others. Explore case..." />
+  <meta property="og:image" content="assets/images/portfolio-avatar/2.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- Favicon -->
-  <link href="assets/images/favicon.png" rel="shortcut icon" />
+  <link href="assets/images/favicon.png" rel="icon" type="image/png" />
   <!-- CSS -->
   <link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
   <link href="assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet" />
   <link href="assets/plugins/swiper/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="assets/plugins/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
   <link href="assets/css/theme.css" rel="stylesheet" />
-  <!-- Fonts/Icons -->
-  <link href="assets/plugins/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
-  <link href="assets/plugins/fontawesome/css/all.css" rel="stylesheet" />
+  <link href="assets/css/custom.css" rel="stylesheet" />
 </head>
 
 <body data-preloader="true">
+  <script>
+    /* Apply saved / system theme before first paint */
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.body.classList.add("theme-dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <!-- Toggle Menu -->
-  <div class="toggle-menu">
-    <!-- Close button -->
-    <button class="toggle-close">
+  <div class="toggle-menu" aria-label="Contact details">
+    <button class="toggle-close" aria-label="Close menu">
       <i class="bi bi-x"></i>
     </button>
-    <!-- end Close button -->
     <h6 class="mono-heading fw-normal mb-2">Phone:</h6>
-    <h4 class="fw-medium">+(254) 746 346 984</h4>
+    <h4 class="fw-medium"><a href="tel:+254746346984">+254 746 346 984</a></h4>
     <div class="mt-4">
       <h6 class="mono-heading fw-normal mb-2">Email:</h6>
-      <h4 class="fw-medium">Kipkemoilvs@gmail.com</h4>
+      <h4 class="fw-medium"><a href="mailto:kipkemoilvs@gmail.com">kipkemoilvs@gmail.com</a></h4>
       <ul class="list-inline-sm mt-3">
-        <li>
-          <a class="button-circle button-circle-sm" href=""><i class="bi bi-facebook"></i></a>
-        </li>
-        <li>
-          <a class="button-circle button-circle-sm" href="#"><i class="bi bi-twitter"></i></a>
-        </li>
-        <li>
-          <a class="button-circle button-circle-sm" href="#"><i class="bi bi-linkedin"></i></a>
-        </li>
+        <li><a class="button-circle button-circle-sm" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+        <li><a class="button-circle button-circle-sm" href="https://www.behance.net/kipkemoielvis" target="_blank" rel="noopener" aria-label="Behance"><i class="bi bi-behance"></i></a></li>
+        <li><a class="button-circle button-circle-sm" href="https://dribbble.com/dynastyelvis" target="_blank" rel="noopener" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a></li>
       </ul>
     </div>
     <div class="mt-4 mt-lg-5">
       <ul class="list-circle">
-        <li>
-          <a class="mono-heading link-decoration" href="#">Link item</a>
-        </li>
-        <li>
-          <a class="mono-heading link-decoration" href="#">Link item</a>
-        </li>
+        <li><a class="mono-heading link-decoration" href="assets/resume/UX%20Elvis%20Kipkemoi%202025%20(1).pdf" target="_blank" rel="noopener">Download Résumé</a></li>
+        <li><a class="mono-heading link-decoration" href="index.html#blog">Case Studies</a></li>
+        <li><a class="mono-heading link-decoration" href="index.html#contact">Get in touch</a></li>
       </ul>
     </div>
     <div class="tm-bottom">
-      <p>&copy; Elvis</p>
+      <p>&copy; Elvis Kipkemoi</p>
     </div>
   </div>
   <!-- end Toggle Menu -->
@@ -71,52 +76,52 @@
             <!-- Social Links -->
             <ul class="list-inline d-inline-block mono-heading fw-medium">
               <li>
-                <a class="link-decoration" href="https://x.com/dynasty_elvis?lang=en" target="_blank">
-                  <i class="fa-brands fa-twitter"></i>
+                <a class="link-decoration" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
                 </a>
               </li>
               <li>
-                <a class="link-decoration"
-                  href="https://www.instagram.com/dynastyelvis/?locale=Online%2Bentertainment%2C%2Breal%2Bperson%2C%2Belectronic%2Bchess%2Band%2Bcards%2C%2Blottery%2C%2Bsports%2C%2Bcomprehensive%2Breputation%2B(Telegram%3A%2B%40UUjd888888).pdfw&hl=en"
-                  target="_blank">
-                  <i class="fa-brands fa-instagram"></i>
+                <a class="link-decoration" href="https://www.behance.net/kipkemoielvis" target="_blank" rel="noopener" aria-label="Behance">
+                  <i class="bi bi-behance"></i>
                 </a>
               </li>
               <li>
-                <a class="link-decoration" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank">
-                  <i class="fa-brands fa-linkedin"></i>
+                <a class="link-decoration" href="https://dribbble.com/dynastyelvis" target="_blank" rel="noopener" aria-label="Dribbble">
+                  <i class="bi bi-dribbble"></i>
                 </a>
               </li>
               <li>
-                <a class="link-decoration" href="https://dribbble.com/dynastyelvis" target="_blank">
-                  <i class="fa-brands fa-dribbble"></i>
+                <a class="link-decoration" href="https://x.com/dynasty_elvis" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                  <i class="bi bi-twitter-x"></i>
                 </a>
               </li>
               <li>
-                <a class="link-decoration" href="https://www.pinterest.com/dynastyelvis/" target="_blank">
-                  <i class="fa-brands fa-pinterest"></i>
+                <a class="link-decoration" href="https://www.instagram.com/dynastyelvis/" target="_blank" rel="noopener" aria-label="Instagram">
+                  <i class="bi bi-instagram"></i>
                 </a>
               </li>
               <li>
-                <a class="link-decoration" href="https://www.behance.net/kipkemoielvis" target="_blank">
-                  <i class="fa-brands fa-behance"></i>
+                <a class="link-decoration" href="https://www.pinterest.com/dynastyelvis/" target="_blank" rel="noopener" aria-label="Pinterest">
+                  <i class="bi bi-pinterest"></i>
                 </a>
               </li>
             </ul>
-
+            <!-- Theme toggle -->
+            <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+              <i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i>
+            </button>
             <!-- Toggle Menu Button -->
-            <button class="menu-dots">
+            <button class="menu-dots" type="button" aria-label="Open contact menu">
               <span></span>
             </button>
-            <!-- end Toggle Menu Button -->
           </div>
         </div>
         <!-- end col -->
         <div class="col-12 col-lg-8 order-lg-1 col-xl-9">
           <div class="py-4">
-            <h1 class="display-2 fw-semi-bold m-0">
+            <a href="index.html" class="text-decoration-none"><h1 class="display-2 fw-semi-bold m-0">
               Elvis <span class="stroke-text">Kipkemoi</span>
-            </h1>
+            </h1></a>
           </div>
         </div>
         <!-- end col -->
@@ -155,7 +160,7 @@
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#testimonial">
-                  <span class="nav-link-desktop">Referees</span>
+                  <span class="nav-link-desktop">Testimonials</span>
                   <span class="nav-link-mobile">T</span>
                   <span class="nav-circle"></span>
                 </a>
@@ -169,8 +174,8 @@
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#blog">
-                  <span class="nav-link-desktop">Blog</span>
-                  <span class="nav-link-mobile">B</span>
+                  <span class="nav-link-desktop">Case Studies</span>
+                  <span class="nav-link-mobile">W</span>
                   <span class="nav-circle"></span>
                 </a>
               </li>
@@ -183,22 +188,19 @@
               </li>
             </ul>
           </div>
-          <!-- end section-nav -->
         </div>
-        <!-- end nav-wrapper -->
         <!-- end Section Navigation -->
       </div>
       <!-- end col -->
 
       <div class="col-12 col-lg-8 col-xl-9">
-        <!-- Sections wrapper -->
         <div class="sections-wrapper" data-bs-spy="scroll" data-bs-target=".section-nav">
           <!-- About section -->
           <div class="section-box" id="about">
             <div class="row g-4 g-xl-5">
               <div class="col-12 col-xl-4">
                 <div class="hero-avatar">
-                  <img src="assets/images/portfolio-avatar/2.png" alt="Elvis Avatar" data-rjs="2" />
+                  <img src="assets/images/portfolio-avatar/2.png" alt="Portrait of Elvis Kipkemoi" />
                   <div class="hero-avatar-text">
                     <span class="typer" id="typer1" data-words="Hi There!, I'm Elvis" data-delay="50"
                       data-deleteDelay="1500"></span>
@@ -318,61 +320,59 @@
             </div>
             <!-- end Portfolio Filter -->
             <div class="row g-4 portfolio-grid">
-              <!-- Portfolio Item 1 -->
               <div class="col-12 col-xl-6 portfolio-item category-1">
                 <div class="portfolio-box">
-                  <!-- Image -->
-                  <img src="assets/images/software-portfolio/3.png" alt="" data-rjs="2" />
-                  <!-- Category -->
-                  <span class="portfolio-category">Web Experiences</span>
-                  <!-- Caption -->
+                  <a href="showcases/provident-fund.html" aria-label="Provident Fund case study"><img src="assets/images/software-portfolio/3.png" alt="Provident Fund project preview" loading="lazy" /></a>
+                  <span class="portfolio-category">Web Experience</span>
                   <div class="portfolio-caption">
-                    <h1><a href="#">Provident Fund</a></h1>
+                    <h1><a href="showcases/provident-fund.html">Provident Fund</a></h1>
                   </div>
                 </div>
-                <!-- end portfolio-box -->
               </div>
-              <!-- Portfolio Item 2 -->
-              <div class="col-12 col-xl-6 portfolio-item category-2">
-                <div class="portfolio-box">
-                  <!-- Image -->
-                  <img src="assets/images/software-portfolio/1.png" alt="" data-rjs="2" />
-                  <!-- Category -->
-                  <span class="portfolio-category">Web Experiences </span>
-                  <!-- Caption -->
-                  <div class="portfolio-caption">
-                    <h1><a href="#">KQ's iRecruitment</a></h1>
-                  </div>
-                </div>
-                <!-- end portfolio-box -->
-              </div>
-              <!-- Portfolio Item 3 -->
               <div class="col-12 col-xl-6 portfolio-item category-1">
                 <div class="portfolio-box">
-                  <!-- Image -->
-                  <img src="assets/images/software-portfolio/2.png" alt="" data-rjs="2" />
-                  <!-- Category -->
-                  <span class="portfolio-category">Mobile Interfaces</span>
-                  <!-- Caption -->
+                  <a href="showcases/letsEat.html" aria-label="Let&#x27;sEat case study"><img src="assets/images/software-portfolio/5.png" alt="Let&#x27;sEat project preview" loading="lazy" /></a>
+                  <span class="portfolio-category">Web Experience</span>
                   <div class="portfolio-caption">
-                    <h1><a href="#">LuxeBite</a></h1>
+                    <h1><a href="showcases/letsEat.html">Let&#x27;sEat</a></h1>
                   </div>
                 </div>
-                <!-- end portfolio-box -->
               </div>
-              <!-- Portfolio Item 4 -->
               <div class="col-12 col-xl-6 portfolio-item category-2">
                 <div class="portfolio-box">
-                  <!-- Image -->
-                  <img src="assets/images/software-portfolio/5.png" alt="" data-rjs="2" />
-                  <!-- Category -->
-                  <span class="portfolio-category">System Interfaces </span>
-                  <!-- Caption -->
+                  <a href="showcases/iRecruitment.html" aria-label="KQ iRecruitment case study"><img src="assets/images/software-portfolio/1.png" alt="KQ iRecruitment project preview" loading="lazy" /></a>
+                  <span class="portfolio-category">System Interface</span>
                   <div class="portfolio-caption">
-                    <h1><a href="#">Let'sEat</a></h1>
+                    <h1><a href="showcases/iRecruitment.html">KQ iRecruitment</a></h1>
                   </div>
                 </div>
-                <!-- end portfolio-box -->
+              </div>
+              <div class="col-12 col-xl-6 portfolio-item category-2">
+                <div class="portfolio-box">
+                  <a href="showcases/hotac.html" aria-label="HOTAC case study"><img src="assets/images/portfolio-latest/19.png" alt="HOTAC project preview" loading="lazy" /></a>
+                  <span class="portfolio-category">System Interface</span>
+                  <div class="portfolio-caption">
+                    <h1><a href="showcases/hotac.html">HOTAC</a></h1>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-xl-6 portfolio-item category-3">
+                <div class="portfolio-box">
+                  <a href="showcases/luxebite.html" aria-label="LuxeBite case study"><img src="assets/images/software-portfolio/2.png" alt="LuxeBite project preview" loading="lazy" /></a>
+                  <span class="portfolio-category">Mobile App</span>
+                  <div class="portfolio-caption">
+                    <h1><a href="showcases/luxebite.html">LuxeBite</a></h1>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-xl-6 portfolio-item category-3">
+                <div class="portfolio-box">
+                  <a href="showcases/kq-mobile-app.html" aria-label="Kenya Airways App case study"><img src="assets/images/portfolio-latest/7.png" alt="Kenya Airways App project preview" loading="lazy" /></a>
+                  <span class="portfolio-category">Mobile App</span>
+                  <div class="portfolio-caption">
+                    <h1><a href="showcases/kq-mobile-app.html">Kenya Airways App</a></h1>
+                  </div>
+                </div>
               </div>
             </div>
             <!-- end row -->
@@ -474,10 +474,10 @@
               </div>
               <div class="col-6 text-end">
                 <!-- Slider Navigation -->
-                <div class="button-circle button-circle-sm button-circle-outline swiper-custom-prev">
+                <div class="button-circle button-circle-sm button-circle-outline swiper-custom-prev" role="button" tabindex="0" aria-label="Previous testimonial">
                   <i class="bi bi-arrow-left"></i>
                 </div>
-                <div class="button-circle button-circle-sm button-circle-outline swiper-custom-next">
+                <div class="button-circle button-circle-sm button-circle-outline swiper-custom-next" role="button" tabindex="0" aria-label="Next testimonial">
                   <i class="bi bi-arrow-right"></i>
                 </div>
               </div>
@@ -509,24 +509,7 @@
                       <h5 class="fw-medium m-0 line-height-140">
                         Grace Vihenda
                       </h5>
-                      <div class="contact-info mt-2" style="font-size: 0.9rem; color: #6c757d;">
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-person-fill me-2"></i>
-                          <span>Snr. Manager, Innovation & Sustainability - Riyadh Air</span>
-                        </div>
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-person-fill me-2"></i>
-                          <span>Strategic Advisor, Future Lab, SkyTeam</span>
-                        </div>
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-telephone-fill me-2"></i>
-                          <span>+254 724 481 421</span>
-                        </div>
-                        <div class="d-flex align-items-center">
-                          <i class="bi bi-envelope-fill me-2"></i>
-                          <span>grace.vihenda@gmail.com</span>
-                        </div>
-                      </div>
+                      <div class="referee-role"><span>Snr. Manager, Innovation & Sustainability - Riyadh Air</span><span>Strategic Advisor, Future Lab, SkyTeam</span></div>
                     </div>
                   </div>
                 </div>
@@ -555,20 +538,7 @@
                       <h5 class="fw-medium m-0 line-height-140">
                         Eunice Wagura
                       </h5>
-                      <div class="contact-info mt-2" style="font-size: 0.9rem; color: #6c757d;">
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-person-fill me-2"></i>
-                          <span>Employer & Industry Relations - Moringa School</span>
-                        </div>
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-telephone-fill me-2"></i>
-                          <span>+254 702 248 259</span>
-                        </div>
-                        <div class="d-flex align-items-center">
-                          <i class="bi bi-envelope-fill me-2"></i>
-                          <span>eunice.wagura@moringaschool.com</span>
-                        </div>
-                      </div>
+                      <div class="referee-role"><span>Employer & Industry Relations - Moringa School</span></div>
                     </div>
                   </div>
                 </div>
@@ -590,55 +560,20 @@
                   </div>
                   <div class="d-flex align-items-center mt-3">
                     <div class="d-inline-block me-3">
-                      <div class="circle-initials">EC</div>
+                      <div class="circle-initials">MH</div>
 
                     </div>
                     <div class="d-inline-block">
                       <h5 class="fw-medium m-0 line-height-140">
                         Mwendia Henry
                       </h5>
-                      <div class="contact-info mt-2" style="font-size: 0.9rem; color: #6c757d;">
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-person-fill me-2"></i>
-                          <span>Innovation Lead - Kenya Airways</span>
-                        </div>
-                        <div class="d-flex align-items-center mb-1">
-                          <i class="bi bi-telephone-fill me-2"></i>
-                          <span>+254 742 233 898</span>
-                        </div>
-                        <div class="d-flex align-items-center">
-                          <i class="bi bi-envelope-fill me-2"></i>
-                          <span>henry.mwendia@kenya-airways.com</span>
-                        </div>
-                      </div>
+                      <div class="referee-role"><span>Innovation Lead - Kenya Airways</span></div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-
-          <style>
-            .circle-initials {
-              display: flex;
-              justify-content: center;
-              align-items: center;
-              background-color: #6c757d;
-              color: white;
-              font-weight: bold;
-              font-size: 1rem;
-              width: 50px;
-              height: 50px;
-              border-radius: 50%;
-              text-transform: uppercase;
-              cursor: pointer;
-              transition: background-color 0.3s ease-in-out;
-            }
-
-            .circle-initials:hover {
-              background-color: #f03a47;
-            }
-          </style>
 
           <!-- end Testimonial section -->
 
@@ -647,43 +582,17 @@
             <div class="row">
               <div class="col-12 col-md-10 col-xl-8">
 
-                <div id="downloadPopup" style="
-                      display: none;
-                      position: fixed;
-                      top: 50%;
-                      left: 50%;
-                      transform: translate(-50%, -50%);
-                      background-color: rgba(0, 0, 0, 0.8);
-                      color: white;
-                      padding: 15px 20px;
-                      border-radius: 5px;
-                      text-align: center;
-                      z-index: 1000;
-                    ">
-                  Resume downloaded successfully!
-                </div>
-
-                <script>
-                  function showDownloadPopup() {
-                    var popup = document.getElementById("downloadPopup");
-                    popup.style.display = "block";
-                    setTimeout(() => {
-                      popup.style.display = "none";
-                    }, 3000);
-                  }
-                </script>
-
                 <h1>Education & Experience</h1>
                 <p>
                   Professional history showcasing UI/UX design expertise and
                   career growth.
                 </p>
+                <div class="resume-actions">
+                  <a class="button button-md" href="assets/resume/UX%20Elvis%20Kipkemoi%202025%20(1).pdf" target="_blank" rel="noopener"><i class="bi bi-download pe-2"></i>Download UX Résumé</a>
+                  <a class="button button-md button-outline" href="assets/resume/Resume-Rono%20Elvis%20Kipkemoi%202025.pdf" target="_blank" rel="noopener">General Résumé (PDF)</a>
+                </div>
               </div>
             </div>
-
-            <script src="assets/js/functions.js"></script>
-
-            <!-- Include Bootstrap Icons -->
 
             <div class="row g-4 g-lg-5 mt-0">
               <div class="col-12 col-xl-6">
@@ -691,7 +600,6 @@
                   <div class="icon-2xl mb-3">
                     <i class="bi bi-mortarboard line-height-100"></i>
                   </div>
-                  <!-- Education box 1 -->
                   <div class="resume-box">
                     <span class="resume-date">2022</span>
                     <h5 class="fw-medium">
@@ -699,7 +607,6 @@
                     </h5>
                     <span>@ Moringa School</span>
                   </div>
-                  <!-- Education box 2 -->
                   <div class="resume-box">
                     <span class="resume-date">2022</span>
                     <h5 class="fw-medium">
@@ -707,7 +614,11 @@
                     </h5>
                     <span>@ Maseno University</span>
                   </div>
-                  <!-- Education box 3 -->
+                  <div class="resume-box">
+                    <span class="resume-date">2022</span>
+                    <h5 class="fw-medium">Full-Stack Software Development</h5>
+                    <span>@ eMobilis Institute</span>
+                  </div>
                   <div class="resume-box">
                     <span class="resume-date">2021</span>
                     <h5 class="fw-medium">Internet of Things (IoT)</h5>
@@ -720,11 +631,6 @@
                     </h5>
                     <span>@ University of London Goldsmiths</span>
                   </div>
-                  <div class="resume-box">
-                    <span class="resume-date">2022</span>
-                    <h5 class="fw-medium">Full-Stack Software Development</h5>
-                    <span>@ eMobilis Institute</span>
-                  </div>
                 </div>
               </div>
               <div class="col-12 col-xl-6">
@@ -735,14 +641,13 @@
                   <!-- Employment box 1 -->
                   <div class="resume-box">
                     <span class="resume-date">Nov 2026 to date</span>
-                    <h5 class="fw-medium">Lead UI/UI Designer
-                    </h5>
-                    <span>Kenya Airways PLC</span>
+                    <h5 class="fw-medium">Lead UI/UX Designer</h5>
+                    <span>@ Kenya Airways</span>
                   </div>
                   <div class="resume-box">
                     <span class="resume-date">Jan 2024 to Nov 2026</span>
-                    <h5 class="fw-medium"> Senior UI/UX Designer</h5>
-                    <span>@ The Kenya Airways</span>
+                    <h5 class="fw-medium">Senior UI/UX Designer</h5>
+                    <span>@ Kenya Airways</span>
                   </div>
 
                   <div class="resume-box">
@@ -772,99 +677,98 @@
           <!-- Clients section -->
           <div class="section-box mt-4" id="clients">
             <h6 class="title-heading mb-4" data-backdrop-text="Clients">
-              People we have worked with
+              Brands I've worked with
             </h6>
             <div class="swiper clients-swiper">
               <div class="swiper-wrapper">
-                <!-- Client box 1 -->
                 <div class="swiper-slide client-box">
-                  <a href="https://hokela.co.ke/">
-                    <img src="assets/images/portfolio-client-logos/1.png" alt="" data-rjs="2" />
+                  <a href="https://hokela.co.ke/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/1.png" alt="Hokela Interactive Africa logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://moringaschool.com/">
-                    <img src="assets/images/portfolio-client-logos/2.png" alt="" data-rjs="2" />
+                  <a href="https://moringaschool.com/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/2.png" alt="Moringa School logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://www.kenya-airways.com/">
-                    <img src="assets/images/portfolio-client-logos/3.png" alt="" data-rjs="2" />
+                  <a href="https://www.kenya-airways.com/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/3.png" alt="Kenya Airways logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://italanta.net/">
-                    <img src="assets/images/portfolio-client-logos/4.png" alt="" data-rjs="2" />
+                  <a href="https://italanta.net/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/4.png" alt="iTalanta logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://www.fahariaviation.com/en/">
-                    <img src="assets/images/portfolio-client-logos/5.png" alt="" data-rjs="2" />
+                  <a href="https://www.fahariaviation.com/en/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/5.png" alt="Fahari Aviation logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://briskmarketing.co.ke/">
-                    <img src="assets/images/portfolio-client-logos/6.png" alt="" data-rjs="2" />
+                  <a href="https://briskmarketing.co.ke/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/6.png" alt="Brisk Marketing logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="dukqa.com">
-                    <img src="assets/images/portfolio-client-logos/7.png" alt="" data-rjs="2" />
+                  <a href="https://dukqa.com/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/7.png" alt="DuKQa logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://aviation-innovation-summit.kenya-airways.com/">
-                    <img src="assets/images/portfolio-client-logos/8.png" alt="" data-rjs="2" />
+                  <a href="https://aviation-innovation-summit.kenya-airways.com/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/8.png" alt="Africa Aviation Innovation Summit logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/9.png" alt="" data-rjs="2" />
+                  <a>
+                    <img src="assets/images/portfolio-client-logos/9.png" alt="Goodhood Realty logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://forticare.kenya-airways.com/">
-                    <img src="assets/images/portfolio-client-logos/10.png" alt="" data-rjs="2" />
+                  <a href="https://forticare.kenya-airways.com/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/10.png" alt="Kenya Airways Medical Centre logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://hiduka.co.ke/">
-                    <img src="assets/images/portfolio-client-logos/11.png" alt="" data-rjs="2" />
+                  <a href="https://hiduka.co.ke/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/11.png" alt="hiDuka logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="https://elewa.education/home">
-                    <img src="assets/images/portfolio-client-logos/12.png" alt="" data-rjs="2" />
+                  <a href="https://elewa.education/home" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/12.png" alt="Elewa logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/13.png" alt="" data-rjs="2" />
+                  <a>
+                    <img src="assets/images/portfolio-client-logos/13.png" alt="The Pride Centre logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/14.png" alt="" data-rjs="2" />
+                  <a href="https://codethedream.org/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/14.png" alt="Code the Dream logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/15.png" alt="" data-rjs="2" />
+                  <a href="https://www.jooust.ac.ke/" target="_blank" rel="noopener">
+                    <img src="assets/images/portfolio-client-logos/15.png" alt="Jaramogi Oginga Odinga University of Science and Technology logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/16.png" alt="" data-rjs="2" />
+                  <a>
+                    <img src="assets/images/portfolio-client-logos/16.png" alt="AdvaTech Office Supplies logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/17.png" alt="" data-rjs="2" />
+                  <a href="showcases/upcycling-studio.html">
+                    <img src="assets/images/portfolio-client-logos/17.png" alt="KQ Upcycling Studio logo" loading="lazy" />
                   </a>
                 </div>
                 <div class="swiper-slide client-box">
-                  <a href="#">
-                    <img src="assets/images/portfolio-client-logos/18.png" alt="" data-rjs="2" />
+                  <a>
+                    <img src="assets/images/portfolio-client-logos/18.png" alt="Kenya Airways Engineering &amp; Maintenance logo" loading="lazy" />
                   </a>
                 </div>
               </div>
@@ -891,722 +795,605 @@
               </div>
             </div>
             <div class="mt-4 mt-lg-5">
-              <!-- Blog Post box 1 -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/76.png"
-                      alt="" />
+                  <a href="showcases/isafari-app.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/73.png" alt="iSafari Staff Travel App preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">KQ Staff Travel Booking</a>
+                    <a href="showcases/isafari-app.html">Mobile App</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">iSafari
-                    </a>
+                    <a class="link-decoration" href="showcases/isafari-app.html">iSafari Staff Travel App</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/isafari-app.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/portfolio-killset-showcases (2)/10.png"
-                      alt="" />
+                  <a href="showcases/isafari-portal.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/76.png" alt="iSafari Staff Travel Portal preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">HMIS</a>
+                    <a href="showcases/isafari-portal.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">KQ Medical Center HMIS
-                    </a>
+                    <a class="link-decoration" href="showcases/isafari-portal.html">iSafari Staff Travel Portal</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/isafari-portal.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/73.png"
-                      alt="" />
+                  <a href="showcases/kq-forticare-hmis.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/portfolio-killset-showcases%20(2)/10.png" alt="FortiCare – KQ Medical Centre HMIS preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/isafari-project-details.html">iSafari App</a>
+                    <a href="showcases/kq-forticare-hmis.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways Medical Centre · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/isafari-project-details.html">iSafari App
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-forticare-hmis.html">FortiCare – KQ Medical Centre HMIS</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/isafari-project-details.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-forticare-hmis.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/40.png"
-                      alt="" />
+                  <a href="showcases/kq-health-website.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/70.png" alt="KQ Health Website preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">KQ Ground Operations</a>
+                    <a href="showcases/kq-health-website.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways Medical Centre · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">KQ Ground Ops
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-health-website.html">KQ Health Website</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-health-website.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/43.png"
-                      alt="" />
+                  <a href="showcases/pride-centre-sims.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/portfolio-killset-showcases%20(2)/1.png" alt="The Pride Centre SIMS preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">iSign</a>
+                    <a href="showcases/pride-centre-sims.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">The Pride Centre · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">iSign
-                    </a>
+                    <a class="link-decoration" href="showcases/pride-centre-sims.html">The Pride Centre SIMS</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/pride-centre-sims.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/46.png"
-                      alt="" />
+                  <a href="showcases/buddy-pass.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/portfolio-killset-showcases%20(2)/4.png" alt="Buddy Pass Automation preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">Performance Appraisals</a>
+                    <a href="showcases/buddy-pass.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2025</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">PMS
-                    </a>
+                    <a class="link-decoration" href="showcases/buddy-pass.html">Buddy Pass Automation</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/buddy-pass.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/49.png"
-                      alt="" />
+                  <a href="showcases/kq-ground-handling-website.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/40.png" alt="KQ Ground Handling Website preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">KQ World Intranet</a>
+                    <a href="showcases/kq-ground-handling-website.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">KQ World
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-ground-handling-website.html">KQ Ground Handling Website</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-ground-handling-website.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/52.png"
-                      alt="" />
+                  <a href="showcases/ground-handling-services-portal.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/67.png" alt="Ground Handling Services Portal preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">KQ Website Booking Engine</a>
+                    <a href="showcases/ground-handling-services-portal.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">KQ Web
-                    </a>
+                    <a class="link-decoration" href="showcases/ground-handling-services-portal.html">Ground Handling Services Portal</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/ground-handling-services-portal.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/55.png"
-                      alt="" />
+                  <a href="showcases/isign.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/43.png" alt="iSign Document Approvals preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">Travel Agents</a>
+                    <a href="showcases/isign.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">Agents Portal
-                    </a>
+                    <a class="link-decoration" href="showcases/isign.html">iSign Document Approvals</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/isign.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/58.png"
-                      alt="" />
+                  <a href="showcases/pms.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/46.png" alt="PMS – Performance Management preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">Innovation Center</a>
+                    <a href="showcases/pms.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2025</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">myIdea Portal
-                    </a>
+                    <a class="link-decoration" href="showcases/pms.html">PMS – Performance Management</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/pms.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/61.png"
-                      alt="" />
+                  <a href="showcases/kq-world-intranet.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/49.png" alt="KQ World Intranet preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">KQ Cargo</a>
+                    <a href="showcases/kq-world-intranet.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">Cargo
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-world-intranet.html">KQ World Intranet</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-world-intranet.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/64.png"
-                      alt="" />
+                  <a href="showcases/kq-booking-engine.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/52.png" alt="KQ Website Booking Engine preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">DevSecOps API Portal</a>
+                    <a href="showcases/kq-booking-engine.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">API Portal
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-booking-engine.html">KQ Website Booking Engine</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-booking-engine.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/67.png"
-                      alt="" />
+                  <a href="showcases/travel-agents-portal.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/55.png" alt="Travel Agents Portal preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">Ground Handlng Services Portal</a>
+                    <a href="showcases/travel-agents-portal.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">Ground Ops
-                    </a>
+                    <a class="link-decoration" href="showcases/travel-agents-portal.html">Travel Agents Portal</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/travel-agents-portal.html">Read case study</a>
                 </div>
               </div>
-
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/70.png"
-                      alt="" />
+                  <a href="showcases/myidea-portal.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/58.png" alt="BITS + MyIdea Portal preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-clinic.html">KQ Health</a>
+                    <a href="showcases/myidea-portal.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2026</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-clinic.html">Health
-                    </a>
+                    <a class="link-decoration" href="showcases/myidea-portal.html">BITS + MyIdea Portal</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-clinic.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/myidea-portal.html">Read case study</a>
                 </div>
               </div>
-              <!-- Blog Post box 2 -->
-
-              <!-- Blog Post box 1 -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/73.png"
-                      alt="" />
+                  <a href="showcases/kq-cargo.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/61.png" alt="KQ Cargo preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/pride-student-system.html">Web XP, System Interface</a>
+                    <a href="showcases/kq-cargo.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Feb 07, 2026</p>
+                  <p class="mb-2">Kenya Airways Cargo · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pride-student-system.html">The Pride Center SIMS
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-cargo.html">KQ Cargo</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pride-student-system.html">Read
-                    more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-cargo.html">Read case study</a>
                 </div>
               </div>
-              <!-- Blog Post box 2 -->
-
-              <!-- Blog Post box 1 -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/40.png"
-                      alt="" />
+                  <a href="showcases/api-portal.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/64.png" alt="DevSecOps API Portal preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/letsEat.html">Web XP, System Interface</a>
+                    <a href="showcases/api-portal.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Dec 25, 2025</p>
+                  <p class="mb-2">Kenya Airways · 2026</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/buddy-pass.html">KQ Buddy Tickets Automation
-                    </a>
+                    <a class="link-decoration" href="showcases/api-portal.html">DevSecOps API Portal</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/buddy-pass.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/api-portal.html">Read case study</a>
                 </div>
               </div>
-              <!-- Blog Post box 2 -->
-
-              <!-- Blog Post box 1 -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/latest-projects/1.png" alt="" />
+                  <a href="showcases/kq-mobile-app.html">
+                    <img src="assets/images/portfolio-latest/7.png" alt="Kenya Airways Mobile App preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="showcases/letsEat.html">Web Experiences</a>
+                    <a href="showcases/kq-mobile-app.html">Mobile App</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 25, 2025</p>
+                  <p class="mb-2">Kenya Airways · 2025</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/letsEat.html">Let'sEat
-                    </a>
+                    <a class="link-decoration" href="showcases/kq-mobile-app.html">Kenya Airways Mobile App</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/letsEat.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/kq-mobile-app.html">Read case study</a>
                 </div>
               </div>
-              <!-- Blog Post box 2 -->
-
-              <!-- Kenya Airways Mobile App 2.0 -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/KQ-App.html">
-                    <img src="assets/images/portfolio-latest/7.png" alt="Kenya Airways Mobile App 2.0" />
+                  <a href="showcases/hotac.html">
+                    <img src="assets/images/portfolio-latest/19.png" alt="HOTAC Hotel Accommodation preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">Mobile App</a>
+                    <a href="showcases/hotac.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Nov 5, 2023</p>
+                  <p class="mb-2">Kenya Airways · 2025</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/KQ-App.html">Kenya Aiways App</a>
+                    <a class="link-decoration" href="showcases/hotac.html">HOTAC Hotel Accommodation</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/KQ-App.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/hotac.html">Read case study</a>
                 </div>
               </div>
-
-
-
-              <!-- Christian Crafts Creations -->
+              <div class="blog-post-box">
+                <div class="blog-post-img">
+                  <a href="showcases/mayfly.html">
+                    <img src="assets/images/portfolio-latest/16.png" alt="MayFly Flight Tracking preview" loading="lazy" />
+                  </a>
+                  <div class="blog-post-category">
+                    <a href="showcases/mayfly.html">System Interface</a>
+                  </div>
+                </div>
+                <div class="blog-post-caption">
+                  <p class="mb-2">Kenya Airways · 2025</p>
+                  <h2>
+                    <a class="link-decoration" href="showcases/mayfly.html">MayFly Flight Tracking</a>
+                  </h2>
+                  <a class="button button-sm button-outline mt-2" href="showcases/mayfly.html">Read case study</a>
+                </div>
+              </div>
+              <div class="blog-post-box">
+                <div class="blog-post-img">
+                  <a href="showcases/smorg.html">
+                    <img src="assets/images/portfolio-latest/1.png" alt="SMORG Simulator Management preview" loading="lazy" />
+                  </a>
+                  <div class="blog-post-category">
+                    <a href="showcases/smorg.html">System Interface</a>
+                  </div>
+                </div>
+                <div class="blog-post-caption">
+                  <p class="mb-2">The Pride Centre · 2025</p>
+                  <h2>
+                    <a class="link-decoration" href="showcases/smorg.html">SMORG Simulator Management</a>
+                  </h2>
+                  <a class="button button-sm button-outline mt-2" href="showcases/smorg.html">Read case study</a>
+                </div>
+              </div>
+              <div class="blog-post-box">
+                <div class="blog-post-img">
+                  <a href="showcases/queue-mgmt.html">
+                    <img src="assets/images/portfolio-latest/10.png" alt="QMS Queue Management preview" loading="lazy" />
+                  </a>
+                  <div class="blog-post-category">
+                    <a href="showcases/queue-mgmt.html">System Interface</a>
+                  </div>
+                </div>
+                <div class="blog-post-caption">
+                  <p class="mb-2">Kenya Airways · 2025</p>
+                  <h2>
+                    <a class="link-decoration" href="showcases/queue-mgmt.html">QMS Queue Management</a>
+                  </h2>
+                  <a class="button button-sm button-outline mt-2" href="showcases/queue-mgmt.html">Read case study</a>
+                </div>
+              </div>
+              <div class="blog-post-box">
+                <div class="blog-post-img">
+                  <a href="showcases/commflex.html">
+                    <img src="assets/images/latest-projects/9.png" alt="CommFlex Toolkit preview" loading="lazy" />
+                  </a>
+                  <div class="blog-post-category">
+                    <a href="showcases/commflex.html">System Interface</a>
+                  </div>
+                </div>
+                <div class="blog-post-caption">
+                  <p class="mb-2">Kenya Airways · 2025</p>
+                  <h2>
+                    <a class="link-decoration" href="showcases/commflex.html">CommFlex Toolkit</a>
+                  </h2>
+                  <a class="button button-sm button-outline mt-2" href="showcases/commflex.html">Read case study</a>
+                </div>
+              </div>
+              <div class="blog-post-box">
+                <div class="blog-post-img">
+                  <a href="showcases/adili.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/22.png" alt="Adili Ethics Website preview" loading="lazy" />
+                  </a>
+                  <div class="blog-post-category">
+                    <a href="showcases/adili.html">Web Experience</a>
+                  </div>
+                </div>
+                <div class="blog-post-caption">
+                  <p class="mb-2">KQ Group Ethics Department · 2025</p>
+                  <h2>
+                    <a class="link-decoration" href="showcases/adili.html">Adili Ethics Website</a>
+                  </h2>
+                  <a class="button button-sm button-outline mt-2" href="showcases/adili.html">Read case study</a>
+                </div>
+              </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
                   <a href="showcases/christian-crafts.html">
-                    <img src="assets/images/portfolio-latest/13.png" alt="Christian Crafts Creations" />
+                    <img src="assets/images/portfolio-latest/13.png" alt="Christian Crafts Creations preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">Web Interfaces</a>
+                    <a href="showcases/christian-crafts.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Sep 15, 2023</p>
+                  <p class="mb-2">Christian Crafts Creations · 2025</p>
                   <h2>
                     <a class="link-decoration" href="showcases/christian-crafts.html">Christian Crafts Creations</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/christian-crafts.html">Read more</a>
-                </div>
-              </div>
-
-
-              <!-- Blog Post box 3 -->
-              <div class="blog-post-box">
-                <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/latest-projects/3.png" alt="" />
-                  </a>
-                  <div class="blog-post-category">
-                    <a href="#">Mobile App Interfaces </a>
-                  </div>
-                </div>
-                <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 1st Sep 2023</p>
-                  <h2>
-                    <a class="link-decoration" href="showcases/hokela.html">LuxeBite App
-                    </a>
-                  </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/hokela.html">Read more</a>
-                </div>
-              </div>
-              <!-- Blog Post box 3 -->
-              <div class="blog-post-box">
-                <div class="blog-post-img">
-                  <a href="showcases/elewa.html">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/34.png" alt="Clean Squad App" />
-                  </a>
-                  <div class="blog-post-category">
-                    <a href="#">Mobile App Interfaces </a>
-                  </div>
-                </div>
-                <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 3rd Dec 2024</p>
-                  <h2>
-                    <a class="link-decoration" href="showcases/elewa.html">Clean Squad App
-                    </a>
-                  </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/elewa.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/christian-crafts.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/latest-projects/5.png" alt="" />
+                  <a href="showcases/provident-fund.html">
+                    <img src="assets/images/latest-projects/5.png" alt="The Provident Fund Portal preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">Web Experiences</a>
+                    <a href="showcases/provident-fund.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 12 Mar 2024</p>
+                  <p class="mb-2">Kenya Airways Group · 2024</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/provident-fund.html">The Provident Fund
-                    </a>
+                    <a class="link-decoration" href="showcases/provident-fund.html">The Provident Fund Portal</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/provident-fund.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/provident-fund.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/latest-projects/6.png" alt="" />
+                  <a href="showcases/iRecruitment.html">
+                    <img src="assets/images/latest-projects/7.png" alt="iRecruitment System preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">Web Experiences </a>
+                    <a href="showcases/iRecruitment.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 2nd Feb 2024</p>
+                  <p class="mb-2">Kenya Airways · 2024</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/aviation-summit.html">Africa Aviation Innovation Summit
-                    </a>
+                    <a class="link-decoration" href="showcases/iRecruitment.html">iRecruitment System</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/aviation-summit.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/iRecruitment.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/latest-projects/7.png" alt="" />
+                  <a href="showcases/aviation-summit.html">
+                    <img src="assets/images/latest-projects/6.png" alt="Africa Aviation Innovation Summit preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces </a>
+                    <a href="showcases/aviation-summit.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 6th Oct 2024</p>
+                  <p class="mb-2">SkyTeam, KQ &amp; AFRAA · 2024</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/iRecruitment.html">iRecruitment System
-                    </a>
+                    <a class="link-decoration" href="showcases/aviation-summit.html">Africa Aviation Innovation Summit</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/iRecruitment.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/aviation-summit.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/hiduqa.html">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/7.png" alt="Fruit Hub App" />
+                  <a href="showcases/upcycling-studio.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/37.png" alt="Upcycling Studio preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">Mobile App Interfaces </a>
+                    <a href="showcases/upcycling-studio.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Oct 25, 2023</p>
+                  <p class="mb-2">Fahari Innovation Hub · Ongoing</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/hiduqa.html">
-                      Fruit Hub App
-                    </a>
+                    <a class="link-decoration" href="showcases/upcycling-studio.html">Upcycling Studio</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/hiduqa.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/upcycling-studio.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/dukqa.html">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/19.png" alt="Task Management System" />
+                  <a href="showcases/letsEat.html">
+                    <img src="assets/images/latest-projects/1.png" alt="Let&#x27;sEat preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces </a>
+                    <a href="showcases/letsEat.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 6th Oct 2024</p>
+                  <p class="mb-2">Let&#x27;sEat Inc. · 2023</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/dukqa.html">Task Management System
-                    </a>
+                    <a class="link-decoration" href="showcases/letsEat.html">Let&#x27;sEat</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/dukqa.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/letsEat.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/hmis-forticare.html">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/22.png" alt="Adili Website" />
+                  <a href="showcases/utravel.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/25.png" alt="UTravel Flight Booking preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">Web Experiences </a>
+                    <a href="showcases/utravel.html">Web Experience</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 6th Oct 2024</p>
+                  <p class="mb-2">UTravel · 2020</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/hmis-forticare.html">Adili Website
-                    </a>
+                    <a class="link-decoration" href="showcases/utravel.html">UTravel Flight Booking</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/hmis-forticare.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/utravel.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/promo-gurus.html">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/25.png" alt="Flight Booking System" />
+                  <a href="showcases/task-management.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/19.png" alt="Task Management System preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces 
-                    </a>
+                    <a href="showcases/task-management.html">System Interface</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 6th Jan 2023</p>
+                  <p class="mb-2">Prolify · 2020</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/promo-gurus.html">Flight Booking System
-                    </a>
+                    <a class="link-decoration" href="showcases/task-management.html">Task Management System</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/promo-gurus.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/task-management.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/latest-projects/9.png" alt="" />
+                  <a href="showcases/fruit-hub.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/7.png" alt="Fruit Hub App preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces 
-                    </a>
+                    <a href="showcases/fruit-hub.html">Mobile App</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on 6th Feb 2025</p>
+                  <p class="mb-2">Fruit Hub · 2020</p>
                   <h2>
-                    <a class="link-decoration" href="/showcases/commflex.html">Commflex
-                    </a>
+                    <a class="link-decoration" href="showcases/fruit-hub.html">Fruit Hub App</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="/showcases/commflex.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/fruit-hub.html">Read case study</a>
                 </div>
               </div>
               <div class="blog-post-box">
                 <div class="blog-post-img">
                   <a href="showcases/laza-app.html">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/31.png" alt="Laza App" />
+                    <img src="assets/images/ux-portfolio-skillset-showcases/31.png" alt="Laza Fashion App preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces </a>
+                    <a href="showcases/laza-app.html">Mobile App</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Oct 25, 2023</p>
+                  <p class="mb-2">Prolify Agency · Ongoing</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/laza-app.html">
-                      Laza App
-                    </a>
+                    <a class="link-decoration" href="showcases/laza-app.html">Laza Fashion App</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/laza-app.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/laza-app.html">Read case study</a>
                 </div>
               </div>
-
-              <!-- SMORG-Flight Simulator Management System 2.0 -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/smorg.html">
-                    <img src="assets/images/portfolio-latest/1.png"
-                      alt="SMORG-Flight Simulator Management System 2.0" />
+                  <a href="showcases/luxebite.html">
+                    <img src="assets/images/latest-projects/3.png" alt="LuxeBite App preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces</a>
+                    <a href="showcases/luxebite.html">Mobile App</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Mar 15, 2024</p>
+                  <p class="mb-2">Personal Exploration · 2019</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/smorg.html">SMORG-Flight Simulator 2.0</a>
+                    <a class="link-decoration" href="showcases/luxebite.html">LuxeBite App</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/smorg.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/luxebite.html">Read case study</a>
                 </div>
               </div>
-
-              <!-- Performance Management System -->
               <div class="blog-post-box">
                 <div class="blog-post-img">
-                  <a href="showcases/pms.html">
-                    <img src="assets/images/portfolio-latest/4.png" alt="Performance Management System" />
+                  <a href="showcases/clean-squad.html">
+                    <img src="assets/images/ux-portfolio-skillset-showcases/34.png" alt="Clean Squad App preview" loading="lazy" />
                   </a>
                   <div class="blog-post-category">
-                    <a href="#">System Interfaces</a>
+                    <a href="showcases/clean-squad.html">Mobile App</a>
                   </div>
                 </div>
                 <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Feb 10, 2024</p>
+                  <p class="mb-2">Clean Squad · 2019</p>
                   <h2>
-                    <a class="link-decoration" href="showcases/pms.html">Performance Management System</a>
+                    <a class="link-decoration" href="showcases/clean-squad.html">Clean Squad App</a>
                   </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/pms.html">Read more</a>
-                </div>
-              </div>
-
-
-              <div class="blog-post-box">
-                <div class="blog-post-img">
-                  <a href="#">
-                    <img src="assets/images/ux-portfolio-skillset-showcases/37.png" alt="" />
-                  </a>
-                  <div class="blog-post-category">
-                    <a href="#">Web Interfaces </a>
-                  </div>
-                </div>
-                <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Oct 25, 2023</p>
-                  <h2>
-                    <a class="link-decoration" href="showcases/upcycling-studio.html">
-                      Upcycling Studio
-                    </a>
-                  </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/upcycling-studio.html">Read more</a>
-                </div>
-              </div>
-
-              <!-- Queue Management System -->
-              <div class="blog-post-box">
-                <div class="blog-post-img">
-                  <a href="showcases/queue-mgmt.html">
-                    <img src="assets/images/portfolio-latest/10.png" alt="Queue Management System" />
-                  </a>
-                  <div class="blog-post-category">
-                    <a href="#">System Interfaces</a>
-                  </div>
-                </div>
-                <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jan 20, 2024</p>
-                  <h2>
-                    <a class="link-decoration" href="showcases/queue-mgmt.html">Queue Management System</a>
-                  </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/queue-mgmt.html">Read more</a>
-                </div>
-              </div>
-
-
-
-              <!-- MayFly -->
-              <div class="blog-post-box">
-                <div class="blog-post-img">
-                  <a href="showcases/mayfly.html">
-                    <img src="assets/images/portfolio-latest/16.png" alt="MayFly" />
-                  </a>
-                  <div class="blog-post-category">
-                    <a href="#">System Interfaces</a>
-                  </div>
-                </div>
-                <div class="blog-post-caption">
-                  <p class="mb-2">Posted on Jul 8, 2025</p>
-                  <h2>
-                    <a class="link-decoration" href="showcases/mayfly.html">MayFly</a>
-                  </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/mayfly.html">Read more</a>
-                </div>
-              </div>
-
-              <!-- HotAc 2.0 -->
-              <div class="blog-post-box">
-                <div class="blog-post-img">
-                  <a href="showcases/hotac.html">
-                    <img src="assets/images/portfolio-latest/19.png" alt="HotAc 2.0" />
-                  </a>
-                  <div class="blog-post-category">
-                    <a href="#">Aviation Systems</a>
-                  </div>
-                </div>
-                <div class="blog-post-caption">
-                  <p class="mb-2">Posted on May 12, 2023</p>
-                  <h2>
-                    <a class="link-decoration" href="showcases/hotac.html">HotAc 2.0</a>
-                  </h2>
-                  <a class="button button-sm button-outline mt-2" href="showcases/hotac.html">Read more</a>
+                  <a class="button button-sm button-outline mt-2" href="showcases/clean-squad.html">Read case study</a>
                 </div>
               </div>
             </div>
           </div>
           <!-- end section-box -->
-          <!-- end Blog section -->
+          <!-- end Case Studies section -->
 
           <!-- Contact section -->
           <div class="section-box mt-4" id="contact">
@@ -1621,8 +1408,8 @@
                   opportunities, or simply a good conversation.
                 </p>
                 <ul class="list-inline-pills mt-4">
-                  <li>Phone: +254746346984</li>
-                  <li>Email: Kipkemoilvs@gmail.com</li>
+                  <li>Phone:&nbsp;<a href="tel:+254746346984">+254 746 346 984</a></li>
+                  <li>Email:&nbsp;<a href="mailto:kipkemoilvs@gmail.com">kipkemoilvs@gmail.com</a></li>
                   <li>Address: Nairobi, Kenya</li>
                 </ul>
                 <p>Reach out, and let's create something amazing together.</p>
@@ -1632,18 +1419,20 @@
             <div class="mt-4 mt-lg-5">
               <!-- Contact Form -->
               <div class="contact-form">
-                <form action="https://api.web3forms.com/submit" method="POST">
+                <form id="contactform" action="https://api.web3forms.com/submit" method="POST">
                   <div class="row gx-3 gy-0">
                     <div class="col-12 col-md-6">
                       <input type="hidden" name="access_key" value="fd746567-bd6d-489e-9865-c9f2bb2054ab" />
-                      <input type="text" name="name" placeholder="Name" required />
+                      <input type="hidden" name="from_name" value="Portfolio contact form" />
+                      <input type="checkbox" name="botcheck" class="d-none" tabindex="-1" autocomplete="off" />
+                      <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required />
                     </div>
                     <div class="col-12 col-md-6">
-                      <input type="email" name="email" placeholder="E-Mail" required />
+                      <input type="email" name="email" placeholder="E-Mail" aria-label="Email" autocomplete="email" required />
                     </div>
                   </div>
-                  <input type="text" id="subject" name="subject" placeholder="Subject" required />
-                  <textarea name="message" placeholder="Message"></textarea>
+                  <input type="text" id="subject" name="subject" placeholder="Subject" aria-label="Subject" required />
+                  <textarea name="message" placeholder="Message" aria-label="Message" required></textarea>
                   <button class="button button-md" type="submit">
                     Send Message
                   </button>
@@ -1659,11 +1448,6 @@
           </div>
           <!-- end section-box -->
           <!-- end Contact section -->
-
-          <!-- Google Maps -->
-          <!-- <div id="map1" class="gmap gmap-sm mt-4 border-radius box-shadow" data-latitude="51.513569"
-            data-longitude="-0.123443">
-          </div> -->
         </div>
         <!-- end sections-wrapper -->
       </div>
@@ -1680,10 +1464,8 @@
     <div class="bg-line-3"></div>
     <div class="bg-line-4"></div>
   </div>
-  <!-- end Background Vertical lines -->
 
   <!-- JavaScripts -->
-  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
   <script src="assets/plugins/jquery.min.js"></script>
   <script src="assets/plugins/plugins.js"></script>
   <script src="assets/js/functions.js"></script>

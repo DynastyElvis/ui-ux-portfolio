@@ -1,0 +1,163 @@
+/*------------------------------------------------
+  Custom styles for Elvis Kipkemoi's portfolio.
+  Loaded after theme.css. Keep site-specific
+  components here instead of inline styles.
+-------------------------------------------------*/
+
+/* ---------- Header: theme toggle ---------- */
+.theme-toggle {
+  position: relative;
+  z-index: 994;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin-left: 16px;
+  border: 0;
+  background: black;
+  color: white;
+  font-size: 1.15rem;
+  border-bottom-right-radius: 0.5em;
+  border-bottom-left-radius: 0.5em;
+  cursor: pointer;
+  transition: background 0.15s ease-out;
+}
+.theme-toggle:hover { background: #f03a47; }
+.theme-toggle .bi-sun { display: none; }
+.theme-dark .theme-toggle { background: #1c1e20; }
+.theme-dark .theme-toggle:hover { background: #f03a47; }
+.theme-dark .theme-toggle .bi-sun { display: inline; }
+.theme-dark .theme-toggle .bi-moon-stars { display: none; }
+.menu-dots { margin-left: 8px; }
+
+/* ---------- Showcase: back link + prev/next ---------- */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 1.5em;
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.9em;
+}
+.back-link i { transition: transform 0.15s ease-out; }
+.back-link:hover i { transform: translateX(-4px); }
+
+.project-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1em;
+  margin-top: 2.5em;
+  padding-top: 2em;
+  border-top: 1px dashed rgba(0, 0, 0, 0.15);
+}
+.project-nav a {
+  display: flex;
+  flex-direction: column;
+  max-width: 48%;
+  text-decoration: none;
+}
+.project-nav a.next { margin-left: auto; text-align: right; }
+.project-nav small {
+  font-family: "Roboto Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.75em;
+  opacity: 0.7;
+}
+.project-nav span { font-weight: 500; }
+.theme-dark .project-nav { border-top-color: rgba(255, 255, 255, 0.15); }
+@media (max-width: 575px) {
+  .project-nav a { max-width: 100%; }
+}
+
+/* ---------- Showcase: design process steps ---------- */
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25em;
+  margin-top: 1em;
+}
+.process-step {
+  position: relative;
+  padding: 1em;
+  border: 1px dashed rgba(0, 0, 0, 0.15);
+  border-radius: 0.5em;
+}
+.process-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: calc(-1.25em - 1px);
+  width: 1.25em;
+  border-bottom: 2px dashed #ccc;
+}
+.process-icon { font-size: 2em; line-height: 1; }
+.process-step h6 { margin: 10px 0 5px; }
+.process-step p { margin: 0; font-size: 0.85em; }
+.theme-dark .process-step { border-color: rgba(255, 255, 255, 0.15); }
+.theme-dark .process-step:not(:last-child)::after { border-color: rgba(255, 255, 255, 0.25); }
+@media (max-width: 991px) {
+  .process-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process-step::after { display: none; }
+}
+@media (max-width: 575px) {
+  .process-steps { grid-template-columns: 1fr; }
+}
+
+/* ---------- Referees ---------- */
+.circle-initials {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #6c757d;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease-in-out;
+}
+.testimonial-swiper .swiper-slide:hover .circle-initials { background-color: #f03a47; }
+.referee-role { margin-top: 0.4em; font-size: 0.9rem; line-height: 1.4; }
+.referee-role span { display: block; }
+
+/* ---------- Forms ---------- */
+input.error-color,
+textarea.error-color { border-color: #f03a47 !important; }
+.contact-form button[disabled] { opacity: 0.6; cursor: wait; }
+
+/* ---------- Résumé download ---------- */
+.resume-actions { display: flex; flex-wrap: wrap; gap: 0.75em; margin-top: 1.25em; }
+
+/* ---------- Images ---------- */
+.client-box img,
+.blog-post-img img,
+.portfolio-box img { border-radius: 0.5em; }
+
+/* ---------- Dark mode: gaps in the base template ---------- */
+.theme-dark .border-radius { background: transparent; }
+.theme-dark ul.list-circle li:before { background: white; }
+ul.list-circle li:before { top: 0.75em; }
+.theme-dark .blog-post-caption p,
+.theme-dark .referee-role { color: rgba(255, 255, 255, 0.6); }
+.theme-dark .client-box a img { opacity: 0.75; }
+.theme-dark .client-box a:hover img { opacity: 1; }
+.theme-dark strong { color: rgba(255, 255, 255, 0.9); }
+.theme-dark hr { border-color: rgba(255, 255, 255, 0.2); }
+.theme-dark .mfp-bg { background: #000; }
+
+/* Smooth theme switching (respect reduced motion) */
+@media (prefers-reduced-motion: no-preference) {
+  body, .section-box, .section-nav, .toggle-menu { transition: background-color 0.2s ease-out, color 0.2s ease-out; }
+}
+
+/* ---------- Header social icons: keep on one line ---------- */
+#header ul.list-inline { white-space: nowrap; margin-bottom: 0; }
+#header ul.list-inline li { padding: 0 5px; }
+@media (max-width: 575px) {
+  #header ul.list-inline li:nth-child(n+5) { display: none; }
+}

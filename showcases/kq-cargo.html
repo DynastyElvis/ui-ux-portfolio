@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KQ Cargo: Shipping and Tracking Made Simple | Elvis Kipkemoi</title>
+  <meta name="description" content="A redesign of the Kenya Airways Cargo web experience covering the public website, shipment tracking and a customer dashboard for managing bookings, quotes..." />
+  <meta name="author" content="Elvis Kipkemoi" />
+  <meta name="color-scheme" content="light dark" />
+  <!-- Social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KQ Cargo: Shipping and Tracking Made Simple | Elvis Kipkemoi" />
+  <meta property="og:description" content="A redesign of the Kenya Airways Cargo web experience covering the public website, shipment tracking and a customer dashboard for managing bookings, quotes..." />
+  <meta property="og:image" content="../assets/images/ux-portfolio-skillset-showcases/61.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Favicon -->
+  <link href="../assets/images/favicon.png" rel="icon" type="image/png" />
+  <!-- CSS -->
+  <link href="../assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
+  <link href="../assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet" />
+  <link href="../assets/plugins/swiper/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="../assets/plugins/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="../assets/css/theme.css" rel="stylesheet" />
+  <link href="../assets/css/custom.css" rel="stylesheet" />
+</head>
+
+<body data-preloader="true">
+  <script>
+    /* Apply saved / system theme before first paint */
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.body.classList.add("theme-dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <!-- Toggle Menu -->
+  <div class="toggle-menu" aria-label="Contact details">
+    <button class="toggle-close" aria-label="Close menu">
+      <i class="bi bi-x"></i>
+    </button>
+    <h6 class="mono-heading fw-normal mb-2">Phone:</h6>
+    <h4 class="fw-medium"><a href="tel:+254746346984">+254 746 346 984</a></h4>
+    <div class="mt-4">
+      <h6 class="mono-heading fw-normal mb-2">Email:</h6>
+      <h4 class="fw-medium"><a href="mailto:kipkemoilvs@gmail.com">kipkemoilvs@gmail.com</a></h4>
+      <ul class="list-inline-sm mt-3">
+        <li><a class="button-circle button-circle-sm" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+        <li><a class="button-circle button-circle-sm" href="https://www.behance.net/kipkemoielvis" target="_blank" rel="noopener" aria-label="Behance"><i class="bi bi-behance"></i></a></li>
+        <li><a class="button-circle button-circle-sm" href="https://dribbble.com/dynastyelvis" target="_blank" rel="noopener" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a></li>
+      </ul>
+    </div>
+    <div class="mt-4 mt-lg-5">
+      <ul class="list-circle">
+        <li><a class="mono-heading link-decoration" href="../assets/resume/UX%20Elvis%20Kipkemoi%202025%20(1).pdf" target="_blank" rel="noopener">Download Résumé</a></li>
+        <li><a class="mono-heading link-decoration" href="../index.html#blog">Case Studies</a></li>
+        <li><a class="mono-heading link-decoration" href="../index.html#contact">Get in touch</a></li>
+      </ul>
+    </div>
+    <div class="tm-bottom">
+      <p>&copy; Elvis Kipkemoi</p>
+    </div>
+  </div>
+  <!-- end Toggle Menu -->
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Header -->
+    <div id="header">
+      <div class="row">
+        <div class="col-12 col-lg-4 col-xl-3 order-lg-2 text-end">
+          <div class="d-inline-flex align-items-center">
+            <!-- Social Links -->
+            <ul class="list-inline d-inline-block mono-heading fw-medium">
+              <li>
+                <a class="link-decoration" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://www.behance.net/kipkemoielvis" target="_blank" rel="noopener" aria-label="Behance">
+                  <i class="bi bi-behance"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://dribbble.com/dynastyelvis" target="_blank" rel="noopener" aria-label="Dribbble">
+                  <i class="bi bi-dribbble"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://x.com/dynasty_elvis" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                  <i class="bi bi-twitter-x"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://www.instagram.com/dynastyelvis/" target="_blank" rel="noopener" aria-label="Instagram">
+                  <i class="bi bi-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://www.pinterest.com/dynastyelvis/" target="_blank" rel="noopener" aria-label="Pinterest">
+                  <i class="bi bi-pinterest"></i>
+                </a>
+              </li>
+            </ul>
+            <!-- Theme toggle -->
+            <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+              <i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i>
+            </button>
+            <!-- Toggle Menu Button -->
+            <button class="menu-dots" type="button" aria-label="Open contact menu">
+              <span></span>
+            </button>
+          </div>
+        </div>
+        <!-- end col -->
+        <div class="col-12 col-lg-8 order-lg-1 col-xl-9">
+          <div class="py-4">
+            <a href="../index.html" class="text-decoration-none"><h1 class="display-2 fw-semi-bold m-0">
+              Elvis <span class="stroke-text">Kipkemoi</span>
+            </h1></a>
+          </div>
+        </div>
+        <!-- end col -->
+      </div>
+      <!-- end row -->
+    </div>
+    <!-- end Header -->
+
+    <!-- Main row -->
+    <div class="row g-4 g-lg-5">
+      <div class="col-12 col-lg-4 col-xl-3">
+        <!-- Section Navigation -->
+        <div class="nav-wrapper">
+          <div class="section-nav">
+            <ul class="nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html#about">
+                  <span class="nav-link-desktop">Home</span>
+                  <span class="nav-link-mobile">H</span>
+                  <span class="nav-circle"></span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="../index.html#blog">
+                  <span class="nav-link-desktop">Case Studies</span>
+                  <span class="nav-link-mobile">W</span>
+                  <span class="nav-circle"></span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html#contact">
+                  <span class="nav-link-desktop">Contact</span>
+                  <span class="nav-link-mobile">C</span>
+                  <span class="nav-circle"></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- end Section Navigation -->
+      </div>
+      <!-- end col -->
+
+      <div class="col-12 col-lg-8 col-xl-9">
+        <div class="sections-wrapper">
+          <div class="section-box">
+            <a class="back-link link-decoration" href="../index.html#blog"><i class="bi bi-arrow-left"></i> Back to all case studies</a>
+<div class="row g-4">
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Designer:</h6>
+                <p>Elvis Kipkemoi</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Category:</h6>
+                <p>Web Experiences</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Year:</h6>
+                <p>2026</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Client:</h6>
+                <p>Kenya Airways Cargo</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Role:</h6>
+                <p>UI/UX &amp; Product Designer</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Tools &amp; Methodologies:</h6>
+                <p>Figma, FigJam, Wireframing, Prototyping, Design Systems</p>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h1>KQ Cargo: Shipping and Tracking Made Simple</h1>
+              <p>
+                A redesign of the Kenya Airways Cargo web experience covering the public website, shipment tracking and a customer dashboard for managing bookings, quotes and claims.
+              </p>
+            </div>
+            <div class="row g-4 mt-2">
+              <div class="col-12">
+                <img class="border-radius" src="../assets/images/ux-portfolio-skillset-showcases/61.png" alt="KQ Cargo homepage" />
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Project Overview &amp; Goals</h4>
+                <p>The aim was to help shippers get quotes, book cargo and track shipments without calling the cargo team, and to give regular customers a dashboard for everything in progress.</p>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Design Process &amp; Approach</h4>
+                <div class="process-steps">
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">📦</div>
+                    <h6>Discovery</h6>
+                    <p>Understanding shipper and forwarder needs.</p>
+                  </div>
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">🛤️</div>
+                    <h6>Journey Mapping</h6>
+                    <p>Quote, book, track and claim flows.</p>
+                  </div>
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">🎨</div>
+                    <h6>UI Design</h6>
+                    <p>Clean logistics UI with KQ Cargo branding.</p>
+                  </div>
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">🧪</div>
+                    <h6>Review</h6>
+                    <p>Iterating on tracking and dashboard views.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Final Design &amp; Solution</h4>
+                <ul class="list-circle">
+                  <li><strong>Cargo homepage:</strong> Book cargo, get a quote or track from the hero.</li>
+                  <li><strong>Shipment tracking:</strong> Step-by-step milestones for each part of a shipment.</li>
+                  <li><strong>Customer dashboard:</strong> Active bookings, completed, pending claims and notifications.</li>
+                  <li><strong>Bookings table:</strong> Bookings with routes, dates and statuses.</li>
+                  <li><strong>Quick actions:</strong> Book cargo, request a quote or track from anywhere.</li>
+                </ul>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Key Features</h4>
+                <ul class="list-circle">
+                  <li>Homepage with booking, quote and track actions</li>
+                  <li>Air waybill shipment tracking</li>
+                  <li>Customer dashboard</li>
+                  <li>Bookings, quotes, claims and notifications tabs</li>
+                </ul>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Challenges &amp; Design Responses</h4>
+                <ul class="list-circle">
+                  <li>
+                    <strong>Challenge:</strong> Complex multi-leg shipments.<br />
+                    <strong>Approach:</strong> Tracking timeline that splits a shipment into parts.
+                  </li>
+                  <li>
+                    <strong>Challenge:</strong> Many open bookings for frequent shippers.<br />
+                    <strong>Approach:</strong> Summary cards and a filterable bookings table.
+                  </li>
+                  <li>
+                    <strong>Challenge:</strong> Reducing calls to the cargo desk.<br />
+                    <strong>Approach:</strong> Self-service quotes, tracking and claims.
+                  </li>
+                </ul>
+              </div>
+              <div class="col-12 col-xl-6">
+                <a class="lightbox-image-box border-radius" href="../assets/images/ux-portfolio-skillset-showcases/62.png" data-image-title="KQ Cargo shipment tracking">
+                  <img src="../assets/images/ux-portfolio-skillset-showcases/62.png" alt="KQ Cargo shipment tracking" loading="lazy" />
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </a>
+              </div>
+              <div class="col-12 col-xl-6">
+                <a class="lightbox-image-box border-radius" href="../assets/images/ux-portfolio-skillset-showcases/63.png" data-image-title="KQ Cargo customer dashboard">
+                  <img src="../assets/images/ux-portfolio-skillset-showcases/63.png" alt="KQ Cargo customer dashboard" loading="lazy" />
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </a>
+              </div>
+            </div>
+            <ul class="list-inline-pills mt-5">
+              <li>#KQCargo</li>
+              <li>#Logistics</li>
+              <li>#WebDesign</li>
+              <li>#KenyaAirways</li>
+              <li>#UXDesign</li>
+              <li>#Figma</li>
+            </ul>
+            <nav class="project-nav" aria-label="More case studies">
+              <a class="prev" href="myidea-portal.html"><small><i class="bi bi-arrow-left"></i> Previous</small><span>BITS + MyIdea Portal</span></a><a class="next" href="api-portal.html"><small>Next <i class="bi bi-arrow-right"></i></small><span>DevSecOps API Portal</span></a>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!-- end col -->
+    </div>
+    <!-- end main row -->
+  </div>
+  <!-- end main container -->
+
+  <!-- Background Vertical lines -->
+  <div class="bg-lines">
+    <div class="bg-line-1"></div>
+    <div class="bg-line-2"></div>
+    <div class="bg-line-3"></div>
+    <div class="bg-line-4"></div>
+  </div>
+
+  <!-- JavaScripts -->
+  <script src="../assets/plugins/jquery.min.js"></script>
+  <script src="../assets/plugins/plugins.js"></script>
+  <script src="../assets/js/functions.js"></script>
+</body>
+
+</html>

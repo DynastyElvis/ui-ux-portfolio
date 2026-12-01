@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kenya Airways Website Booking Engine | Elvis Kipkemoi</title>
+  <meta name="description" content="A redesign concept for the flight search and booking experience on kenya-airways.com, from the homepage search widget through to customers managing their..." />
+  <meta name="author" content="Elvis Kipkemoi" />
+  <meta name="color-scheme" content="light dark" />
+  <!-- Social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kenya Airways Website Booking Engine | Elvis Kipkemoi" />
+  <meta property="og:description" content="A redesign concept for the flight search and booking experience on kenya-airways.com, from the homepage search widget through to customers managing their..." />
+  <meta property="og:image" content="../assets/images/ux-portfolio-skillset-showcases/52.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Favicon -->
+  <link href="../assets/images/favicon.png" rel="icon" type="image/png" />
+  <!-- CSS -->
+  <link href="../assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
+  <link href="../assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet" />
+  <link href="../assets/plugins/swiper/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="../assets/plugins/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="../assets/css/theme.css" rel="stylesheet" />
+  <link href="../assets/css/custom.css" rel="stylesheet" />
+</head>
+
+<body data-preloader="true">
+  <script>
+    /* Apply saved / system theme before first paint */
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.body.classList.add("theme-dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <!-- Toggle Menu -->
+  <div class="toggle-menu" aria-label="Contact details">
+    <button class="toggle-close" aria-label="Close menu">
+      <i class="bi bi-x"></i>
+    </button>
+    <h6 class="mono-heading fw-normal mb-2">Phone:</h6>
+    <h4 class="fw-medium"><a href="tel:+254746346984">+254 746 346 984</a></h4>
+    <div class="mt-4">
+      <h6 class="mono-heading fw-normal mb-2">Email:</h6>
+      <h4 class="fw-medium"><a href="mailto:kipkemoilvs@gmail.com">kipkemoilvs@gmail.com</a></h4>
+      <ul class="list-inline-sm mt-3">
+        <li><a class="button-circle button-circle-sm" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+        <li><a class="button-circle button-circle-sm" href="https://www.behance.net/kipkemoielvis" target="_blank" rel="noopener" aria-label="Behance"><i class="bi bi-behance"></i></a></li>
+        <li><a class="button-circle button-circle-sm" href="https://dribbble.com/dynastyelvis" target="_blank" rel="noopener" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a></li>
+      </ul>
+    </div>
+    <div class="mt-4 mt-lg-5">
+      <ul class="list-circle">
+        <li><a class="mono-heading link-decoration" href="../assets/resume/UX%20Elvis%20Kipkemoi%202025%20(1).pdf" target="_blank" rel="noopener">Download Résumé</a></li>
+        <li><a class="mono-heading link-decoration" href="../index.html#blog">Case Studies</a></li>
+        <li><a class="mono-heading link-decoration" href="../index.html#contact">Get in touch</a></li>
+      </ul>
+    </div>
+    <div class="tm-bottom">
+      <p>&copy; Elvis Kipkemoi</p>
+    </div>
+  </div>
+  <!-- end Toggle Menu -->
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Header -->
+    <div id="header">
+      <div class="row">
+        <div class="col-12 col-lg-4 col-xl-3 order-lg-2 text-end">
+          <div class="d-inline-flex align-items-center">
+            <!-- Social Links -->
+            <ul class="list-inline d-inline-block mono-heading fw-medium">
+              <li>
+                <a class="link-decoration" href="https://www.linkedin.com/in/elvis-kipkemoi-aa3548209/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://www.behance.net/kipkemoielvis" target="_blank" rel="noopener" aria-label="Behance">
+                  <i class="bi bi-behance"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://dribbble.com/dynastyelvis" target="_blank" rel="noopener" aria-label="Dribbble">
+                  <i class="bi bi-dribbble"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://x.com/dynasty_elvis" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                  <i class="bi bi-twitter-x"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://www.instagram.com/dynastyelvis/" target="_blank" rel="noopener" aria-label="Instagram">
+                  <i class="bi bi-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a class="link-decoration" href="https://www.pinterest.com/dynastyelvis/" target="_blank" rel="noopener" aria-label="Pinterest">
+                  <i class="bi bi-pinterest"></i>
+                </a>
+              </li>
+            </ul>
+            <!-- Theme toggle -->
+            <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+              <i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i>
+            </button>
+            <!-- Toggle Menu Button -->
+            <button class="menu-dots" type="button" aria-label="Open contact menu">
+              <span></span>
+            </button>
+          </div>
+        </div>
+        <!-- end col -->
+        <div class="col-12 col-lg-8 order-lg-1 col-xl-9">
+          <div class="py-4">
+            <a href="../index.html" class="text-decoration-none"><h1 class="display-2 fw-semi-bold m-0">
+              Elvis <span class="stroke-text">Kipkemoi</span>
+            </h1></a>
+          </div>
+        </div>
+        <!-- end col -->
+      </div>
+      <!-- end row -->
+    </div>
+    <!-- end Header -->
+
+    <!-- Main row -->
+    <div class="row g-4 g-lg-5">
+      <div class="col-12 col-lg-4 col-xl-3">
+        <!-- Section Navigation -->
+        <div class="nav-wrapper">
+          <div class="section-nav">
+            <ul class="nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html#about">
+                  <span class="nav-link-desktop">Home</span>
+                  <span class="nav-link-mobile">H</span>
+                  <span class="nav-circle"></span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="../index.html#blog">
+                  <span class="nav-link-desktop">Case Studies</span>
+                  <span class="nav-link-mobile">W</span>
+                  <span class="nav-circle"></span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html#contact">
+                  <span class="nav-link-desktop">Contact</span>
+                  <span class="nav-link-mobile">C</span>
+                  <span class="nav-circle"></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- end Section Navigation -->
+      </div>
+      <!-- end col -->
+
+      <div class="col-12 col-lg-8 col-xl-9">
+        <div class="sections-wrapper">
+          <div class="section-box">
+            <a class="back-link link-decoration" href="../index.html#blog"><i class="bi bi-arrow-left"></i> Back to all case studies</a>
+<div class="row g-4">
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Designer:</h6>
+                <p>Elvis Kipkemoi</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Category:</h6>
+                <p>Web Experiences</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Year:</h6>
+                <p>2026</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Client:</h6>
+                <p>Kenya Airways</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Role:</h6>
+                <p>UI/UX &amp; Product Designer</p>
+              </div>
+              <div class="col-12 col-xl-4">
+                <h6 class="mono-heading mb-0">Tools &amp; Methodologies:</h6>
+                <p>Figma, FigJam, Wireframing, Prototyping, Design Systems</p>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h1>Kenya Airways Website Booking Engine</h1>
+              <p>
+                A redesign concept for the flight search and booking experience on kenya-airways.com, from the homepage search widget through to customers managing their profile and account.
+              </p>
+            </div>
+            <div class="row g-4 mt-2">
+              <div class="col-12">
+                <img class="border-radius" src="../assets/images/ux-portfolio-skillset-showcases/52.png" alt="Kenya Airways booking engine homepage" />
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Project Overview &amp; Goals</h4>
+                <p>The aim was to make searching for flights faster and more forgiving, and to give returning customers a personal space to manage their details and bookings.</p>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Design Process &amp; Approach</h4>
+                <div class="process-steps">
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">📊</div>
+                    <h6>Audit</h6>
+                    <p>Reviewing the existing search and booking flow.</p>
+                  </div>
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">🧭</div>
+                    <h6>Flow Design</h6>
+                    <p>Search, results, and account journeys.</p>
+                  </div>
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">🖌️</div>
+                    <h6>UI Design</h6>
+                    <p>Immersive, destination-led visuals.</p>
+                  </div>
+                  <div class="process-step">
+                    <div class="process-icon" aria-hidden="true">🧪</div>
+                    <h6>Testing</h6>
+                    <p>Validating search states and edge cases.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Final Design &amp; Solution</h4>
+                <ul class="list-circle">
+                  <li><strong>Search widget:</strong> Flights, holidays and car hire in one tabbed search.</li>
+                  <li><strong>Smart airport search:</strong> Autocomplete with helpful &ldquo;no airport found&rdquo; guidance.</li>
+                  <li><strong>Quick links:</strong> Manage booking, check in, flight status and schedule.</li>
+                  <li><strong>Personal account:</strong> Profile details and account management for members.</li>
+                  <li><strong>Inspiring offers:</strong> Destination campaigns with clear pricing.</li>
+                </ul>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Key Features</h4>
+                <ul class="list-circle">
+                  <li>Homepage flight search</li>
+                  <li>Airport autocomplete and error states</li>
+                  <li>Manage booking and check-in shortcuts</li>
+                  <li>Customer profile and account management</li>
+                </ul>
+              </div>
+              <div class="col-12">
+                <h4 class="fw-medium">Challenges &amp; Design Responses</h4>
+                <ul class="list-circle">
+                  <li>
+                    <strong>Challenge:</strong> Search errors frustrate users.<br />
+                    <strong>Approach:</strong> Inline guidance and suggestions when an airport is not found.
+                  </li>
+                  <li>
+                    <strong>Challenge:</strong> A busy homepage.<br />
+                    <strong>Approach:</strong> Search first, with campaigns and quick links supporting it.
+                  </li>
+                  <li>
+                    <strong>Challenge:</strong> Returning customers.<br />
+                    <strong>Approach:</strong> A personal account area with editable contact details.
+                  </li>
+                </ul>
+              </div>
+              <div class="col-12 col-xl-6">
+                <a class="lightbox-image-box border-radius" href="../assets/images/ux-portfolio-skillset-showcases/53.png" data-image-title="Airport search autocomplete state">
+                  <img src="../assets/images/ux-portfolio-skillset-showcases/53.png" alt="Airport search autocomplete state" loading="lazy" />
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </a>
+              </div>
+              <div class="col-12 col-xl-6">
+                <a class="lightbox-image-box border-radius" href="../assets/images/ux-portfolio-skillset-showcases/54.png" data-image-title="Customer profile page">
+                  <img src="../assets/images/ux-portfolio-skillset-showcases/54.png" alt="Customer profile page" loading="lazy" />
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </a>
+              </div>
+            </div>
+            <ul class="list-inline-pills mt-5">
+              <li>#BookingEngine</li>
+              <li>#Airline</li>
+              <li>#WebDesign</li>
+              <li>#KenyaAirways</li>
+              <li>#UXDesign</li>
+              <li>#Figma</li>
+            </ul>
+            <nav class="project-nav" aria-label="More case studies">
+              <a class="prev" href="kq-world-intranet.html"><small><i class="bi bi-arrow-left"></i> Previous</small><span>KQ World Intranet</span></a><a class="next" href="travel-agents-portal.html"><small>Next <i class="bi bi-arrow-right"></i></small><span>Travel Agents Portal</span></a>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!-- end col -->
+    </div>
+    <!-- end main row -->
+  </div>
+  <!-- end main container -->
+
+  <!-- Background Vertical lines -->
+  <div class="bg-lines">
+    <div class="bg-line-1"></div>
+    <div class="bg-line-2"></div>
+    <div class="bg-line-3"></div>
+    <div class="bg-line-4"></div>
+  </div>
+
+  <!-- JavaScripts -->
+  <script src="../assets/plugins/jquery.min.js"></script>
+  <script src="../assets/plugins/plugins.js"></script>
+  <script src="../assets/js/functions.js"></script>
+</body>
+
+</html>
