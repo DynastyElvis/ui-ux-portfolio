@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dynastyelvis.github.io/ui-ux-portfolio/sitemap.xml

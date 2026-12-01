@@ -22,6 +22,7 @@
 "use strict";
 
 var $body = $("body");
+var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /*===============================================
   1. Page Preloader
@@ -139,7 +140,7 @@ var swiper = new Swiper(".clients-swiper", {
       spaceBetween: 40
     }
   },
-  autoplay: {
+  autoplay: reduceMotion ? false : {
     delay: 2500,
     disableOnInteraction: false,
   },
@@ -169,7 +170,7 @@ var swiper = new Swiper(".testimonial-swiper", {
     nextEl: ".swiper-custom-next",
     prevEl: ".swiper-custom-prev",
   },
-  autoplay: {
+  autoplay: reduceMotion ? false : {
     delay: 2500,
     disableOnInteraction: false,
   },
@@ -180,6 +181,7 @@ var swiper = new Swiper(".testimonial-swiper", {
   7. Counter
 ===============================================*/
 $(".counter").appear(function () {
+  if (reduceMotion) return;
   $(this).each(function () {
     var $el = $(this);
     var target = parseFloat($el.attr("data-count") || $el.text());
@@ -210,10 +212,17 @@ if (pGrid.length) {
         target: '.portfolio-item'
     },
     animation: {
+        enable: !reduceMotion,
         duration: 250
     }
   });
 }
+
+
+// Filter buttons are keyboard accessible
+$(".filter li").on("keydown", function (e) {
+  if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.click(); }
+});
 
 
 /*===============================================
